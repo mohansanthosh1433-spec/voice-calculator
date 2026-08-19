@@ -1,0 +1,26 @@
+[project]
+name = "voice-based-calculator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Boopathi S", email = "boopathi9092@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pip>=26.2.1",
+    "pipwin>=0.5.2",
+    "pyaudio",
+    "pyttsx3>=2.99",
+    "speechrecognition>=3.17.0",
+]
+
+[project.scripts]
+voice-based-calculator = "voice_based_calculator:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+pyaudio = { url = "https://files.pythonhosted.org/packages/b0/6a/d25812e5f79f06285767ec607b39149d02aa3b31d50c2269768f48768930/PyAudio-0.2.14-cp312-cp312-win_amd64.whl" }
