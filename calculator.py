@@ -1,4 +1,5 @@
 import tkinter as tk
+#stdio.h
 from tkinter import messagebox
 import math
 import re
@@ -18,7 +19,7 @@ engine.setProperty("rate", 165)
 
 
 def speak(text):
-    print("Calculator:", text)
+    print("voice Calculator:", text)
 
     def run_voice():
         try:
@@ -657,10 +658,7 @@ def handle_scientific_voice(command):
     if (
     "square root" in command
     or "root of" in command
-    or command.startswith("root ")
-    or command.startswith("root")
-):
-
+     ):
         scientific_handled[0] = True
 
         if value < 0:
